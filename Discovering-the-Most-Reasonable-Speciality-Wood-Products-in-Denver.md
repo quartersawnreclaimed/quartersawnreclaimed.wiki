@@ -2,7 +2,7 @@ _**“This article is regarding the importance of specialty wood outcomes. It de
 
 ![alt](https://public-files.gumroad.com/jvo5arxlhop8uwtqrnzpl7n7iq88)
 
-Uncovering the proper kind of wood for a task can be a big challenge. Often you need better than just standard lumber. You need something special. You might need something with a special colour or a certain texture. This is when you look for [Specialty Wood Products Denver](https://quartersawnreclaimedwood.com/) These are not your everyday pieces. They are often made from unique trees. They can be for floors, furniture, or even for an entire house. This wood has a special story. It is a way to make a project truly one of a kind. These products can be used in so many ways. They are for everything from large commercial projects to small home DIY jobs.
+Uncovering the proper kind of wood for a task can be a big challenge. Often you need better than just standard lumber. You need something special. You might need something with a special colour or a certain texture. This is when you look for [_**Specialty Wood Products Denver**_](https://quartersawnreclaimedwood.com/) These are not your everyday pieces. They are often made from unique trees. They can be for floors, furniture, or even for an entire house. This wood has a special story. It is a way to make a project truly one of a kind. These products can be used in so many ways. They are for everything from large commercial projects to small home DIY jobs.
 
 **Unique Materials with a Purpose**
 
