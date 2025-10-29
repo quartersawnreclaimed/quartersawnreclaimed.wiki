@@ -1,6 +1,6 @@
 _**“Used barn doors constructed of old wood are an excellent option for Denver residences. They bring with them a unique, special appearance and history that new wood does not provide. Barn doors conserve floor space since they slide along the wall. They are also durable and environmentally friendly as they recycle old material. Businesses locate and prepare this stunning wood so you can own an original door in your residence.”**_
 
-![alt](https://storage.penzu.com/g/6uc3YsBFE8mFhZNA)> > > > > > > > > 
+![alt](https://storage.penzu.com/g/6uc3YsBFE8mFhZNA)
 
 [_**Reclaimed Wood Barn Doors**_](https://quartersawnreclaimedwood.com/) are a unique way to make your Denver home look different if you live there. These doors are no longer exclusive to the farm. They are a trendy means of introducing actual history and visual appeal to any area. Quartersawn Reclaimed Wood assists others in locating and implementing this lovely aged wood.
 
