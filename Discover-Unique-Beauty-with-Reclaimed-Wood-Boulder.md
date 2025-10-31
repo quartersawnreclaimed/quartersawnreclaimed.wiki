@@ -14,7 +14,7 @@ Modern lumber is of inferior quality compared to the quality of the lumber. Old-
 
 **Boulder Homes Uses in Popularity**
 
-![alt](https://i0.wp.com/quartersawnreclaimedwood.com/wp-content/uploads/2019/10/20191030_140037-34.jpg?)
+![alt](https://i0.wp.com/quartersawnreclaimedwood.com/wp-content/uploads/2019/10/20191030_140037-34.jpg?resize=1080%2C810&ssl=1)
 
 Accent walls are used to produce beautiful focal points out of weathered [_**Barn Wood**_](https://quartersawnreclaimedwood.com/barnwood-siding-obs/) or factory planks. The richness of colours and textures makes the painted walls never equivalent in terms of depth and interest. The boards narrate a story each, with nail holes, saw marks and natural ageing patterns.
 
