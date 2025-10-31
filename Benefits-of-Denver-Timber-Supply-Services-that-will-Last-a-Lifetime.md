@@ -1,4 +1,4 @@
-_**“If you select Denver Timber Supply, you get items that are of high quality, durable, and eco-friendly. We want to make sure that your construction experience goes seamlessly and is a complete success by giving you competent suggestions and utilizing only the finest materials. If you build with good wood, you're not just making structures; you're creating legacies that will survive for the future”.**_
+_**“If you select Denver Timber Supply, you get items that are of high quality, durable, and eco-friendly. We want to make sure that your construction experience goes seamlessly and is a complete success by giving you competent suggestions and utilizing only the finest materials. If you build with good wood, you're not just making structures; you're creating legacies that will survive for the future."**_
 
 ![alt](https://ic.pics.livejournal.com/ext_6865616/102458555/929/929_original.jpg)
 
