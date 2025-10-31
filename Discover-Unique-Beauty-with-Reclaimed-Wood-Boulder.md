@@ -1,6 +1,6 @@
 _**“Reclaimed wood has unsurpassed character, sustainability and quality that would move any Boulder home. They provide unique textures, history and environmental advantages making it a perfect choice among conscious homeowners looking to have particular design features.”**_
 
-![alt](https://storage.penzu.com/g/AjCKr9kr2SW7R2Uv)
+![alt](https://i0.wp.com/quartersawnreclaimedwood.com/wp-content/uploads/2025/10/DSC00308-scaled.webp?fit=1920%2C1280&ssl=1)
 
 New lumber can never compete with old wood, as old wood tells its own stories. Reclaimed wood has history, personality and sustainability which is absent in modern materials. Debris of old barns, boards of demolished factories and timbers of old warehouses have a deep texture and colours that cannot be created in an artificial way.
 
