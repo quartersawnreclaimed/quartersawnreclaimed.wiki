@@ -1,0 +1,1 @@
+[Live Edge Shelving in a Kitchen](https://quartersawnreclaimedwood.com/custom-live-edge-shelving-boulder-co) works especially well for open shelving layouts, where dishes, glassware, and everyday items are displayed rather than hidden. The natural wood softens hard surfaces like stone countertops, tile backsplashes, and stainless steel appliances.
