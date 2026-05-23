@@ -1,4 +1,4 @@
-https://t9014982587.p.clickup-attachments.com/t9014982587/a3ce0321-c42a-4af2-a38d-f9cdc03f31c2/CONT.png
+![alt](https://t9014982587.p.clickup-attachments.com/t9014982587/a3ce0321-c42a-4af2-a38d-f9cdc03f31c2/CONT.png)
 
 A fireplace is often the thing people notice in a living room. It brings warmth and comfort into a home. The right mantel can really make your space look great. Show off your personal style. If you are looking for the [_**Fireplace Mantels Denver Colorado**_](https://share.google/16B9N0F2knMcZTm7X) you should think about the design, the material it is made of and how it will be used before you make a decision.
 
