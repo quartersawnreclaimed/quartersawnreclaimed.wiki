@@ -6,7 +6,7 @@ Home exterior design is changing fast, and people who own homes in Denver are th
 
 This year, one of the trends in siding is using natural wood finishes. People are moving away from painting the outside of their homes. Are instead using stains that show off the wood grain? Cedar, redwood and engineered wood products are really popular because they look rustic and modern at the same time, which fits perfectly with the architecture in Colorado's mountains.
 
-People are using colours like walnut honey, oak and weathered grey to create a sophisticated look that blends in with the outdoors in Denver. [Call Now](tel:!17206128654) to discover premium natural wood siding options that enhance your home's beauty and value.
+People are using colours like walnut honey, oak and weathered grey to create a sophisticated look that blends in with the outdoors in Denver. 
 
 **Wider Planks and Mixed Textures**
 
