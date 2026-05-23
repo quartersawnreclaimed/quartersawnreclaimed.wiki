@@ -1,3 +1,5 @@
+![alt](https://t9014982587.p.clickup-attachments.com/t9014982587/e57e3838-f62d-4293-b034-a73f1bf3efbd/image.png)
+
 Home exterior design is changing fast, and people who own homes in Denver are thinking more about how long things will last, how they can help the environment and how their home looks from the outside in 2026. Wood siding is still a choice because it looks good and adds warmth to any home. Whether you are fixing up a home or building a new one, picking the right materials from a company that sells [Wood Siding Supply Denver](https://share.google/Z3wAF8rAi8tqNplvK) can make a big difference in how your home looks and works.
 
 **Natural Finishes are Taking Centre Stage**
