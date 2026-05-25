@@ -13,7 +13,7 @@ Overall, it adds a natural warmth to your home. This article explores how to cho
 
 
 
-Reclaimed furniture reduces the carbon footprint by repurposing different materials that have already been used. It contributes to waste reduction and supports conservation. The key benefits of reclaimed wood include conserving natural resources and lowering the demand for newly manufactured wood. [Contact Us](mailto:sam@quartersawnreclaimedwood.com) today to get free estimate options for sustainable reclaimed furniture in Denver.
+Reclaimed furniture reduces the carbon footprint by repurposing different materials that have already been used. It contributes to waste reduction and supports conservation. The key benefits of reclaimed wood include conserving natural resources and lowering the demand for newly manufactured wood. [_**Contact Us**_](mailto:sam@quartersawnreclaimedwood.com) today to get free estimate options for sustainable reclaimed furniture in Denver.
 
 
 
