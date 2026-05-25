@@ -69,7 +69,7 @@ Before You Start Decorating the Wood Stump and Make a Significant Investment, Yo
 
 **Don’t Forget to Prepare the Surface**
 
-Before you start working on the tress stump, you should be very careful to remove the bark and sand it for extra smoothness. If you want to turn it to something functional and decorative, you must apply the wood preservative to ensure it can prevent weather damage. [**Contact Us**](https://quartersawnreclaimedwood.com/contact/) for Expert Surface Preparation and Wood Treatment Solutions.
+Before you start working on the tress stump, you should be very careful to remove the bark and sand it for extra smoothness. If you want to turn it to something functional and decorative, you must apply the wood preservative to ensure it can prevent weather damage. [_**Contact Us**_](https://quartersawnreclaimedwood.com/contact/) for Expert Surface Preparation and Wood Treatment Solutions.
 
 **Bottom Line**
 
