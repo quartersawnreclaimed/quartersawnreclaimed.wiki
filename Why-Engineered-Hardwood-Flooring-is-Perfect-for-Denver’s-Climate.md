@@ -18,7 +18,7 @@ Also, many engineered hardwood flooring products can be used with heating system
 
 Compared to hardwood flooring, engineered flooring is often easier and faster to install. It can be installed over types of subfloors, including concrete, which is common in many Denver homes and basements. This can help reduce the time and cost of installation. [_**Contact**_](https://quartersawnreclaimedwood.com/contact/) flooring specialists now for professional installation services and a free estimate.
 
-Taking care of engineered hardwood flooring is also easy. You just need to sweep it and mop it occasionally to keep it looking good for years. The top layer is very durable, so it can handle scratches and daily wear, making it a great choice for homes with kids or pets. For homeowners who want flooring that's durable and looks great, [Hardwood Flooring in Denver](https://share.google/I4e6lorg59hd6W2Ai) is still a popular choice.
+Taking care of engineered hardwood flooring is also easy. You just need to sweep it and mop it occasionally to keep it looking good for years. The top layer is very durable, so it can handle scratches and daily wear, making it a great choice for homes with kids or pets. For homeowners who want flooring that's durable and looks great, [_**Hardwood Flooring in Denver**_](https://share.google/I4e6lorg59hd6W2Ai) is still a popular choice.
 
 **An Eco-Friendly Choice for Modern Homes**
 
