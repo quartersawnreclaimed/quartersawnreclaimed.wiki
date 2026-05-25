@@ -1,3 +1,5 @@
+![alt](https://t9014982587.p.clickup-attachments.com/t9014982587/9971f253-7717-444d-8187-89a0fdd25447/image.png)
+
 Choosing [_**Reclaimed Furniture in Denver**_](https://share.google/nhgOpsmwCjZxKEbQ0) is more than just filling the empty corners. You need to pick a timeless, elegant, and sustainable piece that matches your home interior and stands the test of time. Reclaimed furniture in Denver is a versatile choice to give your home a unique touch.
 
 
