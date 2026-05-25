@@ -1,3 +1,5 @@
+![alt](https://miro.medium.com/v2/resize:fit:600/format:webp/0*6xY78ahUEb3uEng7.jpeg)
+
 Honestly, amidst the perfectly decorated space, a leftover tree stump can become an eyesore; however, it doesn’t have to stay that way! Instead of spending thousands of bucks on its removal, nowadays, many homeowners are choosing a creative option of [_**Wood Stump Decor in Aspen, CO**_](https://quartersawnreclaimedwood.com/).
 
 
