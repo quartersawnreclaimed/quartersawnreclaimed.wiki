@@ -38,8 +38,11 @@ Before you initiate the decoration, it is very crucial to prepare it before the 
 
 
 • You Can Remove the Dirt, Debris, and Loose Bark
+
 • Sand the Surfaces to Achieve a Smooth Finish
+
 • Treat for Pests and Fungal Growth
+
 • You Can Also Add Waterproof Sealant and Protect Wood
 
 **Exploring Popular Ideas**
@@ -64,7 +67,9 @@ Before you initiate the decoration, it is very crucial to prepare it before the 
 Before You Start Decorating the Wood Stump and Make a Significant Investment, You Should Carefully Check for:
 
 • Rotting and Decay
+
 • Insect Infection
+
 • Structural Stability
 
 **Don’t Forget to Prepare the Surface**
