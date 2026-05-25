@@ -34,7 +34,7 @@ Decorating a wood stump is a great way to transform a leftover stump into someth
 **Understanding the Core Method and Ideas of Decorating a Tree Stump**
 
 
-Before you initiate the decoration, it is very crucial to prepare it before the decoration. Ideally, preparation is the most crucial step for enhanced durability. [Call Now](tel:!17206128654) for Professional Stump Preparation and Finishing Services.
+Before you initiate the decoration, it is very crucial to prepare it before the decoration. Ideally, preparation is the most crucial step for enhanced durability. 
 
 
 • You Can Remove the Dirt, Debris, and Loose Bark
