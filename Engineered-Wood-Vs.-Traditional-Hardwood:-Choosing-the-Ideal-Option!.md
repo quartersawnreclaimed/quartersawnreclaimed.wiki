@@ -1,3 +1,5 @@
+![alt](https://lh3.googleusercontent.com/sitesv/AA5AbUCCx0ol21Ldc7SRyzC1X0sfV30r2UjngZWjGJxiUk6ljQ3MCsbjnZScL9QtbB9Ja2yAZBhCVmbWYZfpnzPGwky6v1NHOBiZTe4GhgI13voO5OZPiJETJTQtZwNXY5OLX2e9Y0dN07JiEf96VwiF_FjYKtuJcmsR5V_nC5OiKJL7eH8_fkkepN4KX04cgto0BxPxtpbwVV0_CleWuaxiqC6MvHZ_NasvlHo9S6I=w1280)
+
 ### Planning for a Home Renovation? How About Engineered Hardwood Flooring in Aspen?
  
 
@@ -18,27 +20,27 @@ Whether you are renovating a single room or planning for a complete renovation, 
 ### Reasons to Install Engineered Wood
 ###  
 
-Longevity and Durability
+**Longevity and Durability**
 
  
 
 Engineered wood is well-maintained, and it can last for decades. For its multi-layered construction, the core material can strengthen resilience, helping to withstand fluctuation in humidity and moisture. In addition, they are built to ensure every day wear and tear, and it is also an ideal choice for high-traffic areas and busy homes.
 
 
-
+![alt](https://www.google.com/url?q=https%3A%2F%2Fquartersawnreclaimedwood.com%2F&sa=D&sntz=1&usg=AOvVaw2m4SpOmhKJDQHWqlgzoU0z)
 
 
  
 
-Easy to Clean and Maintain
+**Easy to Clean and Maintain**
 
  
 
-Modern [Reclaimed Flooring Wood](https://quartersawnreclaimedwood.com/flooring-obs/) with a contemporary finish is surprisingly low maintenance, and they are designed to meet everyday life. While solid wood requires more care against moisture, engineered wood is a better alternative. The durability, combined with a robust finish, offers significant protection against regular wear. [_**Contact**_](mailto:sam@quartersawnreclaimedwood.com) our team today to get free estimate on engineered hardwood installation.
+Modern [_**Reclaimed Flooring Wood**_](https://quartersawnreclaimedwood.com/flooring-obs/) with a contemporary finish is surprisingly low maintenance, and they are designed to meet everyday life. While solid wood requires more care against moisture, engineered wood is a better alternative. The durability, combined with a robust finish, offers significant protection against regular wear. [_**Contact**_](mailto:sam@quartersawnreclaimedwood.com) our team today to get free estimate on engineered hardwood installation.
 
  
 
-Timeless Appeal
+**Timeless Appeal**
 
  
 
@@ -46,7 +48,7 @@ Investing in engineered wood helps to future-proof the home, offering a timeless
 
  
 
-Resistant to Moisture and Changes
+**Resistant to Moisture and Changes**
 
  
 
@@ -54,7 +56,7 @@ Unlike solid hardwood, engineered wood is highly resistant to humidity and tempe
 
  
 
-Cost-Effective
+**Cost-Effective**
 
  
 
