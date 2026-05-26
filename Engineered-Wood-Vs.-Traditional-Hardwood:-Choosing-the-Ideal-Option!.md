@@ -26,11 +26,8 @@ Whether you are renovating a single room or planning for a complete renovation, 
 
 Engineered wood is well-maintained, and it can last for decades. For its multi-layered construction, the core material can strengthen resilience, helping to withstand fluctuation in humidity and moisture. In addition, they are built to ensure every day wear and tear, and it is also an ideal choice for high-traffic areas and busy homes.
 
+![alt](https://public-files.gumroad.com/8mpd0rws4vn1pbjikkdisvlhxtis)
 
-![alt](https://www.google.com/url?q=https%3A%2F%2Fquartersawnreclaimedwood.com%2F&sa=D&sntz=1&usg=AOvVaw2m4SpOmhKJDQHWqlgzoU0z)
-
-
- 
 
 **Easy to Clean and Maintain**
 
