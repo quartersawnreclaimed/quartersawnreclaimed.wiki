@@ -1,4 +1,4 @@
-_“Today, homeowners have understood the importance of siding for their homes. It easily protects your home and also enhances the curb appeal too. It also adds value to your home. You should invest in it to keep your home safe from harsh weather conditions and other harmful contaminants like moth, mildew etc. You should hire the services of a trusted siding company to protect your home as well as maintain the structural integrity of your home.”_
+**_“Today, homeowners have understood the importance of siding for their homes. It easily protects your home and also enhances the curb appeal too. It also adds value to your home. You should invest in it to keep your home safe from harsh weather conditions and other harmful contaminants like moth, mildew etc. You should hire the services of a trusted siding company to protect your home as well as maintain the structural integrity of your home.”_**
 
 ![alt](https://miro.medium.com/v2/resize:fit:640/format:webp/0*D-kxwcYlH1vrQS1Q.png)
 
