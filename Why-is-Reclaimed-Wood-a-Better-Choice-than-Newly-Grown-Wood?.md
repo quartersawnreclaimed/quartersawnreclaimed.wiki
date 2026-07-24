@@ -44,7 +44,7 @@ If You Want to Buy Reclaimed Wood in Denver, You Should Know the Reasons:
 
  
 
-**Love for the Environment **
+**Love for the Environment**
 
  
 
@@ -68,7 +68,7 @@ Distressed woods look great when it is used in different ways. They offer a vint
 
  
 
-**Preserve History **
+**Preserve History**
 
  
 
