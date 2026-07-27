@@ -32,4 +32,3 @@ If you want to make your home look really nice with custom wood ceilings, you sh
 
  
 
-Michael Anderson is a writer who knows a lot about homes and design. He has been writing about this for a long time, and he really likes helping people make their homes look nice and beautiful.
