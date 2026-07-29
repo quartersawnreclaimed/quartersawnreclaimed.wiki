@@ -46,6 +46,6 @@ We are a local, family-owned business located in Wheat Ridge, Colorado. We under
 
 We don't just sell wood; we provide a comprehensive consultation. We can advise you on the best wood species for your specific sun exposure, the ideal finishes to maintain the wood’s natural beauty, and the best installation practices for the Denver climate. Whether you are a DIY enthusiast or working with a professional contractor, we ensure you have the materials and the knowledge to succeed.
 
-[**Contact Us**](https://quartersawnreclaimedwood.com/contact/) Today to Start Your Transformation
+**[Contact Us](https://quartersawnreclaimedwood.com/contact/) Today to Start Your Transformation**
 
 Don’t settle for generic, plastic-looking siding that fades and cracks over time. Give your home the warmth and prestige of authentic, salvaged timber. We are ready to help you select the perfect siding materials Denver homeowners trust to enhance and protect their properties. Call Us today or visit our Wheat Ridge showroom to explore our inventory and receive a free quote for your project. Let us help you build a legacy with wood that has already stood the test of time.
