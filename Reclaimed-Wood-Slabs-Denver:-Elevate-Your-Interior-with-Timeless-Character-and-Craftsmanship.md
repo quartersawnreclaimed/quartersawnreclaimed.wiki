@@ -2,7 +2,7 @@ _**"In conclusion, finding the best reclaimed wood slabs Denver has to offer mea
 
  
 
-
+![alt](https://t9014982587.p.clickup-attachments.com/t9014982587/e7b12d9c-02ca-4f48-96cd-79845948d037/Screenshot%202026-07-29%20164232.jpg)
 
 
 
