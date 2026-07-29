@@ -1,6 +1,6 @@
 **“In conclusion, investing in premium Siding Materials Denver from QuarterSawn Reclaimed Wood is a smart decision for homeowners seeking durability, natural beauty, and sustainable building solutions. Our reclaimed wood siding combines expert craftsmanship with long-term performance to enhance both the appearance and value of your home.”**
 
-![alt](https://assets.sutori.com/user-uploads/image/4e446c87-9446-4862-b393-06d377b97aff/imgi_8_slide-2-1.jpeg)
+![alt](https://public-files.gumroad.com/kbggcledajozjj0urhz6xcxq265r)
 
 When it comes to protecting and beautifying your home, the exterior is your first line of defense and your primary statement of style. For homeowners in the Mile High City, selecting the right [**Siding Materials Denver**](https://quartersawnreclaimedwood.com/reclaimed-wood-siding/) offers is about more than just aesthetics; it is about finding a solution that stands up to Colorado’s intense sun, heavy snow, and rapid temperature shifts. We believe that your home deserves an exterior that is as resilient as it is breathtaking.
 
@@ -18,13 +18,13 @@ At QuarterSawn Reclaimed Wood, we take pride in the structural integrity of our 
 
 Sustainability is at the heart of everything we do. By choosing reclaimed siding, you are actively participating in a circular economy. We rescue high-quality timber that would otherwise be discarded, reducing the demand for fresh logging and minimizing the carbon footprint of your construction project. It is a choice that looks good and feels good.
 
-![alt](https://assets.sutori.com/user-uploads/image/20c019df-7f2f-4380-a535-5f13700cc362/imgi_23_backgroundbg.jpeg)
+![alt](https://public-files.gumroad.com/4ftt6agiz9hxcgdy0o2e84hxwpeo)
 
 **Experience the QuarterSawn Reclaimed Wood Difference**
 
 What sets our company apart is our commitment to the "QuarterSawn" method. This specialized milling technique results in wood that is cut perpendicular to the growth rings, creating a vertical grain. This isn’t just for looks; it makes the wood significantly more stable. For homeowners looking for premium Siding Materials Denver, this stability is crucial in preventing the "cupping" or "crowning" often seen in lower-quality wood siding.
 
-Our Expertise Allows Us to Offer a Variety of Styles and Finishes, Including:
+**Our Expertise Allows Us to Offer a Variety of Styles and Finishes, Including:**
 
 **• Rustic Barn Wood Siding:** Featuring the original weathered face for a classic, mountain-cabin feel.
 
