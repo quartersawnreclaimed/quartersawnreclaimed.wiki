@@ -1,4 +1,4 @@
-**“In conclusion, investing in premium Siding Materials Denver from QuarterSawn Reclaimed Wood is a smart decision for homeowners seeking durability, natural beauty, and sustainable building solutions. Our reclaimed wood siding combines expert craftsmanship with long-term performance to enhance both the appearance and value of your home.”**
+_**“In conclusion, investing in premium Siding Materials Denver from QuarterSawn Reclaimed Wood is a smart decision for homeowners seeking durability, natural beauty, and sustainable building solutions. Our reclaimed wood siding combines expert craftsmanship with long-term performance to enhance both the appearance and value of your home.”**_
 
 ![alt](https://public-files.gumroad.com/kbggcledajozjj0urhz6xcxq265r)
 
