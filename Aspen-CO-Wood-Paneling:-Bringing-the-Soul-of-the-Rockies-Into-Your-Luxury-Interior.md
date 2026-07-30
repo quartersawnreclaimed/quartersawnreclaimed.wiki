@@ -10,7 +10,7 @@ Reclaimed wood wall treatments and surfaces are far more than mere decorative ad
 
  
 
-The interior of a home in the Rocky Mountains should be a reflection of its surroundings majestic, enduring, and deeply rooted in nature. Many homeowners want materials that reflect the natural beauty of the Rockies without looking artificial or mass-produced. For this reason, many Colorado homeowners choose [Exterior Wood Paneling](https://quartersawnreclaimedwood.com/wood-planks-exterior-wall-panels-denver/) to create warm and timeless interiors. Using naturally aged reclaimed wood adds character and warmth that new lumber cannot easily replicate. 
+The interior of a home in the Rocky Mountains should be a reflection of its surroundings majestic, enduring, and deeply rooted in nature. Many homeowners want materials that reflect the natural beauty of the Rockies without looking artificial or mass-produced. For this reason, many Colorado homeowners choose [**Exterior Wood Paneling**](https://quartersawnreclaimedwood.com/wood-planks-exterior-wall-panels-denver/) to create warm and timeless interiors. Using naturally aged reclaimed wood adds character and warmth that new lumber cannot easily replicate. 
 
  
 
