@@ -8,7 +8,7 @@ A dining table is much more than just a piece of furniture. It is the centrepiec
 
  
 
-**Think about the Type of Wood and What Makes it Special**
+**Think About the Type of Wood and What Makes It Special**
 
  
 
