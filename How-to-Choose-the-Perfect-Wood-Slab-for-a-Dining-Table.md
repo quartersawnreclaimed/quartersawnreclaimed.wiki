@@ -4,7 +4,7 @@
 
 
 
-A dining table is much more than just a piece of furniture. It is the centrepiece that brings people together. When you are choosing a wood slab for your dining table, you need to think about the style, size and how durable it is. You also need to think about the characteristics of the wood. Whether you like a look a rustic look or an elegant look, choosing good-quality [**_Wood Slabs Boulder_**](https://quartersawnreclaimedwood.com/) people trust can help you create a dining table that will be a part of your home for a long time.
+A dining table is much more than just a piece of furniture. It is the centrepiece that brings people together. When you are choosing a wood slab for your dining table, you need to think about the style, size and how durable it is. You also need to think about the characteristics of the wood. Whether you like a look a rustic look or an elegant look, choosing good-quality [**Wood Slabs Boulder**](https://quartersawnreclaimedwood.com/) people trust can help you create a dining table that will be a part of your home for a long time.
 
  
 
@@ -12,7 +12,7 @@ A dining table is much more than just a piece of furniture. It is the centrepiec
 
  
 
-Every type of wood is different. Oak, walnut, maple and cherry are popular because they are strong, have patterns and will last a long time. When you are looking at a wood slab, pay attention to the pattern of the wood, the knots, the different colours, and the natural edges. These things make each [**_Dining Table_**](https://quartersawnreclaimedwood.com/planks-4-obs/) unique.
+Every type of wood is different. Oak, walnut, maple and cherry are popular because they are strong, have patterns and will last a long time. When you are looking at a wood slab, pay attention to the pattern of the wood, the knots, the different colours, and the natural edges. These things make each [**Dining Table**](https://quartersawnreclaimedwood.com/planks-4-obs/) unique.
 
  
 
@@ -56,7 +56,7 @@ Choosing a wood slab that experts in Boulder recommend can help you create a cus
 
  
 
-Choosing the wood slab for your dining table takes time and attention to detail. You need to think about the type of wood, the size, and the finish. If you choose a slab, you can turn an ordinary dining area into a special place where people will want to gather. Take your time. Work with people who know what they are doing to get the best results. [**_Contact_**](https://quartersawnreclaimedwood.com/contact/) a knowledgeable wood specialist to get expert guidance before making your final selection.
+Choosing the wood slab for your dining table takes time and attention to detail. You need to think about the type of wood, the size, and the finish. If you choose a slab, you can turn an ordinary dining area into a special place where people will want to gather. Take your time. Work with people who know what they are doing to get the best results. [**Contact**](https://quartersawnreclaimedwood.com/contact/) a knowledgeable wood specialist to get expert guidance before making your final selection.
 
  
 
