@@ -24,7 +24,7 @@ Wider planks can make rooms look bigger because there are fewer lines across the
 
  
 
-For people who want a high-end look [Wide Plank Hardwood Flooring Denver](https://quartersawnreclaimedwood.com/) offers a mix of natural look and modern design. Thicker boards can also help create a visual base for a room without making other design parts look too busy.
+For people who want a high-end look [**Wide Plank Hardwood Flooring Denver**](https://quartersawnreclaimedwood.com/) offers a mix of natural look and modern design. Thicker boards can also help create a visual base for a room without making other design parts look too busy.
 
  
 
