@@ -54,7 +54,7 @@ When you look for reclaimed wood for sale in Denver, check the condition, the si
 
 
 
-Choosing the Right [**Reclaimed Barn Wood**](https://quartersawnreclaimedwood.com/barnwood-siding-obs/)
+**Choosing the Right** [**Reclaimed Barn Wood**](https://quartersawnreclaimedwood.com/barnwood-siding-obs/)
 
  
 
