@@ -1,3 +1,5 @@
+![alt](https://miro.medium.com/v2/resize:fit:640/format:webp/0*uGOPYUzDD4iswOIC.jpg)
+
 Choosing the right wood planks can change how your home looks, feels and feels alive. From farmhouse rooms to sleek modern spaces, wood planks for floors or walls can match your design and stand the test of time. If you are a homeowner looking at [**Denver Wood Planks Colorado**](https://quartersawnreclaimedwood.com/planks-4-obs/) knowing the type of wood, the finish, how durable it is and what care it needs can make the choice much simpler.
 
 **Consider Your Home’s Interior Style**
