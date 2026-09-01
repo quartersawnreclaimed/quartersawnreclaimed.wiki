@@ -1,4 +1,4 @@
-"Reclaimed timber Denver projects are bringing history, sustainability, and style together. Choosing the best reclaimed timber Denver offers ensures you add character and value to your space while supporting eco-friendly design.”
+_**"Reclaimed timber Denver projects are bringing history, sustainability, and style together. Choosing the best reclaimed timber Denver offers ensures you add character and value to your space while supporting eco-friendly design.”**_
 
 ![alt](https://t9014982587.p.clickup-attachments.com/t9014982587/060a0606-e995-4079-ab2e-8351f028549b/imgi_23_backgroundbg.jpeg)
 
@@ -93,7 +93,7 @@ Installing reclaimed timber Denver style can actually boost a property’s resal
 
  
 
-To Keep that Character Intact, Follow these Tips:
+**To Keep that Character Intact, Follow these Tips:**
 
  
 
