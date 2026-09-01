@@ -39,13 +39,13 @@ Using reclaimed timber isn’t just about style. It’s a move towards sustainab
 Not all reclaimed wood is created equal. Here’s what to check for when on the hunt for the best reclaimed timber Denver has to offer Call Now for help finding reclaimed timber that matches your project requirements:
 
  
-**• Source:** Look for timbers sourced from old barns, historic buildings, or decommissioned factories
+**• Source:** Look for timbers sourced from old barns, historic buildings, or decommissioned factories.
 
-**• Condition:** Ensure the wood is free from pests, rot, and excessive warping
+**• Condition:** Ensure the wood is free from pests, rot, and excessive warping.
 
-**• Certification:** Reputable suppliers can provide documentation for authenticity and sustainability
+**• Certification:** Reputable suppliers can provide documentation for authenticity and sustainability.
 
-**• Finishing:** Some prefer a rustic look, while others want a more polished finish. Know your style
+**• Finishing:** Some prefer a rustic look, while others want a more polished finish. Know your style.
 
  
 
@@ -57,15 +57,15 @@ Reclaimed timber is versatile. Here’s how Denverites are using it in homes and
 
  
 
-**1. Flooring:** Ads warmth and character to any room
+**1. Flooring:** Ads warmth and character to any room.
 
-**2. Ceiling Beams:** Perfect for that mountain lodge vibe, even in the heart of the city
+**2. Ceiling Beams:** Perfect for that mountain lodge vibe, even in the heart of the city.
 
-**3. Accent Walls:** Create focal points in living rooms or bedrooms
+**3. Accent Walls:** Create focal points in living rooms or bedrooms.
 
-**4. Furniture:** Tables, shelves, and benches that double as conversation pieces
+**4. Furniture:** Tables, shelves, and benches that double as conversation pieces.
 
-**5. Outdoor Spaces:** Decks and pergolas that withstand Colorado’s changing seasons
+**5. Outdoor Spaces:** Decks and pergolas that withstand Colorado’s changing seasons.
 
  
 
