@@ -65,7 +65,7 @@ Reclaimed timber is versatile. Here’s how Denverites are using it in homes and
 
 **4. Furniture:** Tables, shelves, and benches that double as conversation pieces
 
-**5. Outdoor Spaces: Decks and pergolas that withstand Colorado’s changing seasons**
+**5. Outdoor Spaces:** Decks and pergolas that withstand Colorado’s changing seasons
 
  
 
@@ -73,7 +73,7 @@ Reclaimed timber is versatile. Here’s how Denverites are using it in homes and
 
  
 
-Take a stroll through RiNo or LoDo districts. You’ll find art galleries with reclaimed timber accent walls, breweries sporting rough-hewn communal tables, and homes where century-old [Raw Beams](https://quartersawnreclaimedwood.com/beams-mantels-obs/) frame fireplaces. The best part? Each piece is one-of-a-kind. [**Contact Us**](https://quartersawnreclaimedwood.com/contact/) to explore reclaimed timber ideas for your own space.
+Take a stroll through RiNo or LoDo districts. You’ll find art galleries with reclaimed timber accent walls, breweries sporting rough-hewn communal tables, and homes where century-old [**Raw Beams**](https://quartersawnreclaimedwood.com/beams-mantels-obs/) frame fireplaces. The best part? Each piece is one-of-a-kind. [**Contact Us**](https://quartersawnreclaimedwood.com/contact/) to explore reclaimed timber ideas for your own space.
 
  
 
@@ -127,7 +127,7 @@ Reclaimed timber is salvaged from old structures, giving it unique character, de
 
  
 
-2. Is Reclaimed Wood Safe to Use in Homes?
+**2. Is Reclaimed Wood Safe to Use in Homes?**
 
  
 
