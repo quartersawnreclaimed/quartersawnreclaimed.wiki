@@ -61,8 +61,11 @@ Did you know? Well-maintained wood ceilings can last 40 years or more, making th
 A Few Design Ideas from Aspen’s Top Designers:
 
 • Pair Whitewashed Wood with Dark Beams for a Mountain-Modern Look
+
 • Add Indirect Lighting Behind Crown Molding for Subtle Drama
+
 • Finish Panels with a Matte Sealant to Highlight Natural Grain
+
 • Combine Wood Ceiling Panels with Stone Fireplaces for a Cozy Lodge Feel
 
 **Trends in Wood Ceiling Panels Aspen CO**
